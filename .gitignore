@@ -2,3 +2,5 @@
 /.claude
 /.superpowers
 /docs
+node_modules
+shell/.next/
